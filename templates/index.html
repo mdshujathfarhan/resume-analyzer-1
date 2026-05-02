@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+
+    <!-- Particle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            z-index: -1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-top: 50px;
+            color: white;
+        }
+
+        .name-tag {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 16px;
+            color: #00c6ff;
+            font-weight: bold;
+        }
+
+        textarea {
+            width: 60%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 10px;
+            border: none;
+            resize: none;
+        }
+
+        input[type="file"] {
+            margin-top: 10px;
+            color: white;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #00c6ff;
+            color: black;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #00aacc;
+        }
+
+        .section-title {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        .privacy {
+            margin-top: 15px;
+            font-size: 12px;
+            color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div class="container">
+
+    <div class="name-tag">Developed by Farhan 🚀</div>
+
+    <h1>AI Resume Analyzer</h1>
+
+    <form action="/analyze" method="post" enctype="multipart/form-data">
+
+        <!-- Resume Text -->
+        <div class="section-title">Paste Resume</div>
+        <textarea name="resume_text" rows="6" placeholder="Paste your resume here..."></textarea>
+
+        <p>OR</p>
+
+        <!-- File Upload -->
+        <div class="section-title">Upload Resume (PDF and word document only)</div>
+        <input type="file" name="resume_file">
+
+
+        <br>
+
+        <button type="submit">Analyze Resume</button>
+
+    </form>
+
+    <!-- Privacy Note -->
+    <div class="privacy">
+        Your resume is processed securely and not stored permanently.
+    </div>
+
+</div>
+
+<!-- Particle Script -->
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 100 },
+    "size": { "value": 3 },
+    "move": { "speed": 2 },
+    "line_linked": {
+      "enable": true,
+      "distance": 150
+    }
+  }
+});
+</script>
+
+</body>
+</html>
